@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1C1A7D332EA485C3006059F7 /* Auth in Frameworks */ = {isa = PBXBuildFile; productRef = 1C1A7D322EA485C3006059F7 /* Auth */; };
+		1C1A7D352EA485C3006059F7 /* Functions in Frameworks */ = {isa = PBXBuildFile; productRef = 1C1A7D342EA485C3006059F7 /* Functions */; };
+		1C1A7D372EA485C3006059F7 /* PostgREST in Frameworks */ = {isa = PBXBuildFile; productRef = 1C1A7D362EA485C3006059F7 /* PostgREST */; };
+		1C1A7D392EA485C3006059F7 /* Realtime in Frameworks */ = {isa = PBXBuildFile; productRef = 1C1A7D382EA485C3006059F7 /* Realtime */; };
+		1C1A7D3B2EA485C3006059F7 /* Storage in Frameworks */ = {isa = PBXBuildFile; productRef = 1C1A7D3A2EA485C3006059F7 /* Storage */; };
+		1C1A7D3D2EA485C3006059F7 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 1C1A7D3C2EA485C3006059F7 /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1C0ADE4A2EA356EE00651F41 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +61,12 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1C1A7D372EA485C3006059F7 /* PostgREST in Frameworks */,
+				1C1A7D352EA485C3006059F7 /* Functions in Frameworks */,
+				1C1A7D3D2EA485C3006059F7 /* Supabase in Frameworks */,
+				1C1A7D332EA485C3006059F7 /* Auth in Frameworks */,
+				1C1A7D3B2EA485C3006059F7 /* Storage in Frameworks */,
+				1C1A7D392EA485C3006059F7 /* Realtime in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +93,7 @@
 				1C0ADE3E2EA356EC00651F41 /* discord-clone */,
 				1C0ADE4C2EA356EE00651F41 /* discord-cloneTests */,
 				1C0ADE562EA356EE00651F41 /* discord-cloneUITests */,
+				1C1A7D312EA485C3006059F7 /* Frameworks */,
 				1C0ADE3D2EA356EC00651F41 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +106,13 @@
 				1C0ADE532EA356EE00651F41 /* discord-cloneUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		1C1A7D312EA485C3006059F7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +135,12 @@
 			);
 			name = "discord-clone";
 			packageProductDependencies = (
+				1C1A7D322EA485C3006059F7 /* Auth */,
+				1C1A7D342EA485C3006059F7 /* Functions */,
+				1C1A7D362EA485C3006059F7 /* PostgREST */,
+				1C1A7D382EA485C3006059F7 /* Realtime */,
+				1C1A7D3A2EA485C3006059F7 /* Storage */,
+				1C1A7D3C2EA485C3006059F7 /* Supabase */,
 			);
 			productName = "discord-clone";
 			productReference = 1C0ADE3C2EA356EC00651F41 /* discord-clone.app */;
@@ -195,6 +224,9 @@
 			);
 			mainGroup = 1C0ADE332EA356EC00651F41;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1C0ADE3D2EA356EC00651F41 /* Products */;
 			projectDirPath = "";
@@ -558,6 +590,50 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C1A7D322EA485C3006059F7 /* Auth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Auth;
+		};
+		1C1A7D342EA485C3006059F7 /* Functions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Functions;
+		};
+		1C1A7D362EA485C3006059F7 /* PostgREST */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = PostgREST;
+		};
+		1C1A7D382EA485C3006059F7 /* Realtime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Realtime;
+		};
+		1C1A7D3A2EA485C3006059F7 /* Storage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Storage;
+		};
+		1C1A7D3C2EA485C3006059F7 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C1A7CBF2EA47C2A006059F7 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1C0ADE342EA356EC00651F41 /* Project object */;
 }
